@@ -4,7 +4,7 @@ go 1.19
 
 require (
 	github.com/cloudwego/hertz v0.4.0
-	github.com/gorilla/websocket v1.5.0
+	github.com/gorilla/websocket v1.5.3
 )
 
 require (
